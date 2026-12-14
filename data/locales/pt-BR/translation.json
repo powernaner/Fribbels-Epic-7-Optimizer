@@ -445,6 +445,7 @@
   "Optimizer": "Otimizador",
   "Optionally, if you want to load your storage items, open the storage menu after loading in the lobby": "Opcional: se quiser carregar os itens do armazém, abra o menu do armazém depois de entrar no lobby",
   "Options": "Opções",
+  "400% CDmg cap": "Teto DanoCrí 400%",
   "OR": "OU",
   "Other": "Outros",
   "Over 5 billion permutations selected. For faster results, try applying stricter filters or using a lower Top N%.": "Mais de 5 bilhões de combinações selecionadas. Use filtros mais restritivos ou reduza o Top N% para acelerar.",
@@ -620,6 +621,7 @@
   "Use hero priority": "Usar prioridade",
   "Use merge to update all your gear after using the scanner or screenshot tool.": "Use mesclar para atualizar todos os seus equipamentos depois de usar o escaneador ou a ferramenta de capturas de tela.",
   "Use merge to update all your gear with new screenshots.": "Use mesclar para atualizar todos os seus equipamentos com novas capturas de tela.",
+  "Use local cached data": "Usar dados em cache local",
   "Use penetration set bonus for damage optimization": "Usar o bônus do conjunto da Penetração na otimização de dano",
   "Use rage set bonus for damage optimization": "Usar o bônus do conjunto da Raiva na otimização de dano",
   "Use reforged stats": "Usar reforja",
@@ -1180,5 +1182,6 @@
   "Mconf": "Mconf",
   "Heroes must have filters to optimize, click 'Edit filters' to change their stat and item filters.": "Os heróis precisam ter filtros para otimizar. Clique em 'Editar filtros' para alterar os filtros de atributos e de itens.",
   "Material": "Material",
-  "Class": "Classe"
+  "Class": "Classe",
+  "Use Fervor set bonus for damage optimization": "Usar o bônus do conjunto do Esforço na otimização de dano"
 }
