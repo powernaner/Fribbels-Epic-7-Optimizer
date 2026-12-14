@@ -1,3 +1,42 @@
+# Fribbels Epic 7 Optimizer em português (pt-BR)
+
+Versão em português do otimizador de equipamentos de Epic Seven criado pelo [Fribbels](https://github.com/fribbels/Fribbels-Epic-7-Optimizer). Ela usa como base a versão atualizada do [RexQian](https://github.com/RexQian/Fribbels-Epic-7-Optimizer), com os heróis e artefatos mais recentes, e acrescenta a tradução completa para o português do Brasil.
+
+É gratuita e sem fins comerciais. Quando o RexQian lança uma atualização (heróis novos, correções), ela chega aqui logo depois, já traduzida.
+
+## Como baixar
+
+Baixe o arquivo do seu sistema na página de [**versões (Releases)**](https://github.com/powernaner/Fribbels-Epic-7-Optimizer/releases/latest):
+
+| Sistema | Arquivo |
+|---|---|
+| Windows | `FribbelsE7Optimizer-Setup-...exe` |
+| Mac com chip Apple (M1, M2, M3, M4) | `FribbelsE7Optimizer-...-arm64.dmg` |
+| Mac com processador Intel | `FribbelsE7Optimizer-....dmg` (sem `arm64` no nome) |
+
+Os requisitos são os mesmos do original, incluindo o Java 8 de 64 bits (veja abaixo, em *Requirements*).
+
+**No Mac:** o app não é autenticado pela Apple, então o macOS bloqueia a primeira abertura. Vá em Ajustes do Sistema > Privacidade e Segurança e clique em "Abrir Mesmo Assim". Se aparecer a mensagem de que o app está danificado, rode no Terminal:
+
+```
+xattr -cr /Applications/FribbelsE7Optimizer.app
+```
+
+## Idioma e seus dados
+
+- O app abre em português se o seu sistema estiver em português. Se não estiver, clique em "Português (BR)" em Configurações.
+- Seus heróis, itens e builds ficam salvos em `Documentos/FribbelsOptimizerSaves`. Instalar esta versão por cima de outra não apaga nada.
+
+## Créditos
+
+- **Fribbels**: criador do otimizador.
+- **RexQian**: mantém a versão atualizada com os dados do jogo.
+- **Renan Teles (Powernaner)**: tradução para o português e esta versão.
+
+Dúvidas e sugestões: abra uma [issue](https://github.com/powernaner/Fribbels-Epic-7-Optimizer/issues).
+
+_________________
+
 # Fribbels Epic 7 Gear Optimizer
 
 This is a tool for organizing gear and optimizing gear and unit builds for Epic 7. Gearing units can be time consuming and it's not easy to find optimal combinations of gear within the game, so I made this to help make the gearing process easier.
