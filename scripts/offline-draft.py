@@ -343,8 +343,8 @@ def verify(root: Path) -> list[Path]:
 
 def ensure_tag(tag: str, commit: str) -> None:
     """Create the lightweight tag only after the required packages verify; never move it."""
-    repo = os.environ.get("GITHUB_REPOSITORY", "RexQian/Fribbels-Epic-7-Optimizer")
-    if repo != "RexQian/Fribbels-Epic-7-Optimizer":
+    repo = os.environ.get("GITHUB_REPOSITORY", "powernaner/Fribbels-Epic-7-Optimizer")
+    if repo != "powernaner/Fribbels-Epic-7-Optimizer":
         raise RuntimeError("Unexpected release repository")
     endpoint = f"repos/{repo}/git/ref/tags/{tag}"
     found = command("gh", "api", endpoint, allow_failure=True)
