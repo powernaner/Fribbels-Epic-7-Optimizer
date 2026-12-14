@@ -16,7 +16,7 @@ Baixe o arquivo do seu sistema na página de [**versões (Releases)**](https://g
 
 Os requisitos são os mesmos do original, incluindo o Java 8 de 64 bits (veja abaixo, em *Requirements*).
 
-**No Mac:** o app não é autenticado pela Apple, então o macOS bloqueia a primeira abertura. Vá em Ajustes do Sistema > Privacidade e Segurança e clique em "Abrir Mesmo Assim". Se aparecer a mensagem de que o app está danificado, rode no Terminal:
+**No Mac:** o app não é autenticado pela Apple, então o macOS bloqueia a primeira abertura, às vezes dizendo que o app "está danificado". Ele não está. Depois de arrastar o app para a pasta Aplicativos, abra o Terminal, cole o comando abaixo e aperte Enter. Depois disso ele abre normalmente.
 
 ```
 xattr -cr /Applications/FribbelsE7Optimizer.app
